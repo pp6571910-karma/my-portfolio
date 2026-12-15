@@ -99,3 +99,17 @@ section p {
         padding: 45px 5%;
     }
 }
+.resume-btn {
+    display: inline-block;
+    background: #1769aa;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 8px;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+.resume-btn:hover {
+    background: #102a43;
+}

@@ -115,10 +115,11 @@ section p {
 }
 
 .profile-photo {
-    width: 180px;
-    height: 220px;
-    object-fit: cover;
-    object-position: center top;
+    width: 220px !important;
+    height: 280px !important;
+    object-fit: cover !important;
+    object-position: center 10% !important;
     border-radius: 15px;
+    border: 3px solid #1e6091;
     margin-bottom: 20px;
 }

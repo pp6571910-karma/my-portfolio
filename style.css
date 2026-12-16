@@ -123,3 +123,26 @@ section p {
     border: 3px solid #1e6091;
     margin-bottom: 20px;
 }
+
+
+#projects {
+    text-align: center;
+}
+
+#projects h3 {
+    background: #f0f7ff;
+    padding: 20px;
+    margin: 15px auto 0;
+    max-width: 600px;
+    border-radius: 10px 10px 0 0;
+    color: #1e6091;
+}
+
+#projects p {
+    background: #f0f7ff;
+    padding: 15px 20px 20px;
+    margin: 0 auto 20px;
+    max-width: 600px;
+    border-radius: 0 0 10px 10px;
+    line-height: 1.6;
+}
